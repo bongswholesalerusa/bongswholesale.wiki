@@ -7,4 +7,4 @@ BENEFITS OF STARTING AN WHOLESALE ONLINE SMOKE SHOP
 * It's easier to serve the growing smoke shop industry's segment of customers.
 * The majority of people search on the internet first to see what they want or need to purchase.
 * You are able to offer a greater variety of items, especially using drop-shipping services.
-* ********You can look for new businesses and ship your products to almost everywhere, thereby expanding your client base.
+* You can look for new businesses and ship your products to almost everywhere, thereby expanding your client base.
